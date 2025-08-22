@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.my-info {
+  background: purple;
+  padding: 1rem;
+
+}
+
+p,
+input {
+  margin: 5px;
+}
